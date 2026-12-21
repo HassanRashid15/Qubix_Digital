@@ -1,0 +1,36 @@
+{
+    "projects":  [
+                     {
+                         "id":  "docmed",
+                         "title":  "Docmeds",
+                         "subtitle":  "Healthcare E-Commerce \u0026 Pharmacy Management Platform",
+                         "description":  "Docmed is a comprehensive healthcare e-commerce frontend application that provides an intuitive interface for pharmacy management and medical supply ordering. The platform features a responsive design with real-time inventory visualization, secure prescription upload interface, multi-payment gateway integration UI, and an interactive admin dashboard with analytics. Built with modern React patterns and optimized for performance across all devices.",
+                         "tags":  [
+
+                                  ],
+                         "image":  "http://orbix.test/wp-content/uploads/2026/06/ChatGPT-Image-Jun-9-2026-01_43_46-AM.png",
+                         "live":  "https://docmed-2ydp02dba-hassanrashid15s-projects.vercel.app/",
+                         "github":  "https://github.com/username/ecommerce-platform",
+                         "logo":  "http://orbix.test/wp-content/uploads/2026/06/afd380e2-284e-4231-85c1-f8c68bf9197f_medium.webp",
+                         "about":  "hello about",
+                         "aboutCopy":  "hello organization",
+                         "resultScreenshots":  [
+                                                   "http://orbix.test/wp-content/uploads/2026/06/ChatGPT-Image-Jun-9-2026-01_43_46-AM.png",
+                                                   "http://orbix.test/wp-content/uploads/2026/06/df16eefb-fb94-4735-beeb-f7f2e2aa75fd-1.png",
+                                                   "http://orbix.test/wp-content/uploads/2026/06/afd380e2-284e-4231-85c1-f8c68bf9197f_medium-1.webp",
+                                                   "http://orbix.test/wp-content/uploads/2026/06/ChatGPT-Image-Jun-9-2026-01_43_46-AM.png"
+                                               ],
+                         "caseStudy":  {
+                                           "process":  "Requirement gathering with pharmacy workflow analysis Designing HIPAA-aware architecture considerations Creating accessible and user-friendly UI for patients",
+                                           "results":  "35% improvement in order processing efficiency 50% faster medicine search and filtering 99.9% system uptime during peak demand Reduced inventory mismatch incidents by 40%",
+                                           "overview":  "@{client=Docmed Healthcare Solutions; impact=Improved order processing efficiency by 35%, reduced inventory mismatch incidents by 40%, and achieved 99.9% system uptime during peak demand; duration=6 Months; industry=Healthcare \u0026 Pharmacy Technology; solution=Built a modern React application with responsive design, real-time inventory visualization, and secure prescription upload interface; teamSize=1 Frontend Developer; challenge=Create a responsive and intuitive frontend application for pharmacy management and medical supply ordering}",
+                                           "solution":  "Created responsive medicine catalog with advanced filtering and search functionality Implemented shopping cart with persistent state using Redux Toolkit Built prescription upload interface with drag-and-drop and preview features Integrated Stripe.js for secure payment processing with multiple payment methods Designed interactive admin dashboard with charts and data visualization Optimized performance with code splitting and lazy loading",
+                                           "challenge":  "Inaccurate stock visibility causing overselling of medicines Poor mobile experience affecting patient accessibility Lack of automation in pharmacy order management System downtime during peak seasonal demand",
+                                           "technical":  "Frontend: React 18, TypeScript Styling: Tailwind CSS with custom design system UI/UX: Framer Motion animations Deployment: Vercel hosting with CI/CD Performance: Code splitting, lazy loading, image optimization Architecture: Custom hooks, reusable components, optimized rendering Testing: Jest, React Testing Library",
+                                           "painPoints":  "Inaccurate stock visibility causing overselling of medicines Poor mobile experience affecting patient accessibility Lack of automation in pharmacy order management System downtime during peak seasonal demand"
+                                       }
+                     }
+                 ],
+    "total":  1,
+    "totalPages":  1
+}
